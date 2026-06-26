@@ -1,4 +1,32 @@
-# Student ID 012718562
+#####################################################################
+# 
+# Project: Package Delivery Routing System
+#
+# Version: 1.1.5
+#
+# Author: Joel Trimmer
+#
+# Purpose:
+# This application simulates a real-world package delivery system
+# using Python data structures and algorithms. The program loads
+# package, address, and distance data from CSV files, assigns packages
+# to delivery trucks, and optimizes routes using a nearest-neighbor
+# heuristic approach.
+#
+# The system implements a custom chaining hash table for efficient
+# package lookup, address normalization for accurate distance mapping,
+# and a time-based simulation to track package delivery status,
+# truck assignments, and mileage throughout the delivery day.
+#
+# Technologies:
+# Python 3
+# CSV Data Processing
+# Custom Data Structures
+# Greedy Algorithms
+# Object-Oriented Programming
+#
+#####################################################################
+
 import csv
 import datetime
 
